@@ -44,6 +44,26 @@
     line-height: 1.05; margin: 18px 0 26px; letter-spacing: -.01em;
   }
   .hero p { max-width: 560px; font-size: 19px; color: var(--muted); }
+  .hero-inner { display: flex; align-items: center; gap: 44px; }
+  .portrait {
+    flex: 0 0 auto; width: 190px; height: 190px; border-radius: 50%;
+    overflow: hidden; position: relative;
+    background: #e6e0d6; border: 1px solid var(--line);
+  }
+  .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; position: relative; }
+  .portrait::before, .thumb::before {
+    content: "Photo"; position: absolute; inset: 0; display: flex;
+    align-items: center; justify-content: center;
+    font-family: system-ui, sans-serif; font-size: 12px; letter-spacing: .2em;
+    text-transform: uppercase; color: #a39b8e;
+  }
+  .thumb {
+    position: relative; overflow: hidden; background: #e6e0d6;
+    aspect-ratio: 4 / 3; margin: -34px -28px 24px;
+    border-bottom: 1px solid var(--line);
+  }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; position: relative; transition: transform .4s ease; }
+  .card:hover .thumb img { transform: scale(1.03); }
 
   section { padding: 70px 0; border-top: 1px solid var(--line); }
   h2 {
@@ -83,6 +103,10 @@
   #mentions p { margin-bottom: 12px; }
   #mentions strong { color: var(--ink); font-weight: 600; }
 
+  @media (max-width: 640px) {
+    .hero-inner { flex-direction: column; align-items: flex-start; gap: 26px; }
+    .portrait { width: 140px; height: 140px; }
+  }
   @media (max-width: 560px) {
     header.top nav a { margin-left: 16px; }
     .hero { padding: 70px 0 60px; }
@@ -102,9 +126,14 @@
   </header>
 
   <div class="hero">
+    <div class="hero-inner">
+    <div class="portrait"><img src="images/profil.jpg" alt="Portrait de Hervé Pezzini" onerror="this.style.display='none'"></div>
+    <div>
     <div class="eyebrow">Photographe</div>
     <h1>Hervé Pezzini</h1>
     <p>Photographe auteur et professionnel. Retrouvez ci-dessous mes séries créatives, mes portraits et mes images de musiciens, chacun présenté dans son propre espace.</p>
+    </div>
+    </div>
   </div>
 </div>
 
@@ -115,6 +144,7 @@
 
       <!-- ▼▼ SÉRIE 1 ▼▼ -->
       <a class="card" href="https://hervepezzini1.wixsite.com/inconnusfamiliers" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/inconnus-familiers.jpg" alt="Photo de la série Inconnus Familiers" loading="lazy" onerror="this.style.display='none'"></div>
         <div class="num">01</div>
         <h3>Inconnus Familiers</h3>
         <p>Images du livre publié aux éditions Snap Collective Publishing : des inconnus saisis dans la rue, exclusivement en argentique. « Peut-être que, comme pour moi, ces inconnus vous deviendront familiers. »</p>
@@ -123,6 +153,7 @@
 
       <!-- ▼▼ SÉRIE 2 ▼▼ -->
       <a class="card" href="https://hervepezzini1.wixsite.com/safeminite" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/sa-feminite.jpg" alt="Photo de la série Sa féminité" loading="lazy" onerror="this.style.display='none'"></div>
         <div class="num">02</div>
         <h3>Sa féminité</h3>
         <p>Une déclaration photographique : des fragments de féminité saisis sur le vif, sans mise en scène, pour célébrer les petits riens de l'être aimé.</p>
@@ -131,6 +162,7 @@
 
       <!-- ▼▼ SÉRIE 3 ▼▼ -->
       <a class="card" href="https://hervepezzini1.wixsite.com/pavillonn" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/pavillon-n.jpg" alt="Photo de la série Dix jours au Pavillon N" loading="lazy" onerror="this.style.display='none'"></div>
         <div class="num">03</div>
         <h3>Dix jours au Pavillon N</h3>
         <p>Des nuits sans sommeil, des mots qui se dérobent, dix jours à l'écart du monde. Puis la lente remontée à la surface, et ceux qui ont attendu au bord.</p>
@@ -146,6 +178,7 @@
     <h2>Portraits</h2>
     <div class="grid single">
       <a class="card" href="https://hervepezzini1.wixsite.com/portraits" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/portraits.jpg" alt="Photo de portrait" loading="lazy" onerror="this.style.display='none'"></div>
         <h3>Portraits</h3>
         <p>Portraits, photos de famille, de grossesse et de naissance, réalisés dans l'Ain, l'Isère et le Rhône.</p>
         <span class="go">Découvrir →</span>
@@ -159,6 +192,7 @@
     <h2>Musiciens</h2>
     <div class="grid single">
       <a class="card" href="https://hervepezzini1.wixsite.com/musiciens" target="_blank" rel="noopener">
+        <div class="thumb"><img src="images/musiciens.jpg" alt="Photo de musiciens" loading="lazy" onerror="this.style.display='none'"></div>
         <h3>Musiciens</h3>
         <p>Des musiciens saisis sur scène, dans la lumière et l'énergie du moment. D'autres, dans le calme du studio de photo.</p>
         <span class="go">Découvrir →</span>
