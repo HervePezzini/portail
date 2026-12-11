@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hervé Pezzini — Photographe</title>
+<meta name="description" content="Hervé Pezzini, photographe. Découvrez mes séries et mes projets photographiques.">
+<style>
+  :root {
+    --bg: #f6f3ee;
+    --ink: #1d1b19;
+    --muted: #6f6a63;
+    --line: #d9d3c9;
+    --accent: #8a5a2b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 28px; }
+
+  header.top {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 28px 0; border-bottom: 1px solid var(--line);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 12px; letter-spacing: .18em; text-transform: uppercase;
+  }
+  header.top nav a { margin-left: 26px; text-decoration: none; color: var(--muted); }
+  header.top nav a:hover { color: var(--ink); }
+
+  .hero { padding: 110px 0 90px; }
+  .hero .eyebrow {
+    font-family: system-ui, sans-serif; font-size: 12px;
+    letter-spacing: .28em; text-transform: uppercase; color: var(--accent);
+  }
+  .hero h1 {
+    font-weight: 400; font-size: clamp(42px, 8vw, 84px);
+    line-height: 1.05; margin: 18px 0 26px; letter-spacing: -.01em;
+  }
+  .hero p { max-width: 560px; font-size: 19px; color: var(--muted); }
+
+  section { padding: 70px 0; border-top: 1px solid var(--line); }
+  h2 {
+    font-weight: 400; font-size: 13px; letter-spacing: .26em;
+    text-transform: uppercase; font-family: system-ui, sans-serif;
+    color: var(--muted); margin-bottom: 38px;
+  }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+  .grid.single { grid-template-columns: minmax(260px, 420px); }
+  section[id] { scroll-margin-top: 10px; }
+  .card {
+    display: block; text-decoration: none; padding: 34px 28px 30px;
+    background: #fff; border: 1px solid var(--line);
+    transition: transform .2s ease, border-color .2s ease;
+  }
+  .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+  .card .num { font-family: system-ui, sans-serif; font-size: 12px; letter-spacing: .2em; color: var(--accent); }
+  .card h3 { font-weight: 400; font-size: 26px; margin: 14px 0 10px; }
+  .card p { color: var(--muted); font-size: 16px; margin-bottom: 22px; }
+  .card .go { font-family: system-ui, sans-serif; font-size: 12px; letter-spacing: .16em; text-transform: uppercase; }
+
+  .about { display: grid; grid-template-columns: 1fr; gap: 20px; max-width: 640px; font-size: 18px; }
+
+  .contact a.mail { font-size: clamp(22px, 4vw, 34px); text-decoration: none; border-bottom: 1px solid var(--accent); }
+  .contact p { color: var(--muted); margin-top: 16px; }
+
+  footer {
+    border-top: 1px solid var(--line); padding: 30px 0 50px;
+    font-family: system-ui, sans-serif; font-size: 13px; color: var(--muted);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+  footer a { color: var(--muted); }
+
+  #mentions { background: #efebe4; }
+  #mentions .txt { max-width: 720px; font-family: system-ui, sans-serif; font-size: 14px; color: var(--muted); }
+  #mentions p { margin-bottom: 12px; }
+  #mentions strong { color: var(--ink); font-weight: 600; }
+
+  @media (max-width: 560px) {
+    header.top nav a { margin-left: 16px; }
+    .hero { padding: 70px 0 60px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <span>H. Pezzini</span>
+    <nav>
+      <a href="#series">Séries créatives</a>
+      <a href="#portraits">Portraits</a>
+      <a href="#musiciens">Musiciens</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="eyebrow">Photographe</div>
+    <h1>Hervé Pezzini</h1>
+    <p>Photographe auteur et professionnel. Retrouvez ci-dessous mes séries créatives, mes portraits et mes images de musiciens, chacun présenté dans son propre espace.</p>
+  </div>
+</div>
+
+<section id="series">
+  <div class="wrap">
+    <h2>Séries créatives</h2>
+    <div class="grid">
+
+      <!-- ▼▼ SÉRIE 1 ▼▼ -->
+      <a class="card" href="https://hervepezzini1.wixsite.com/inconnusfamiliers" target="_blank" rel="noopener">
+        <div class="num">01</div>
+        <h3>Inconnus Familiers</h3>
+        <p>Images du livre publié aux éditions Snap Collective Publishing : des inconnus saisis dans la rue, exclusivement en argentique. « Peut-être que, comme pour moi, ces inconnus vous deviendront familiers. »</p>
+        <span class="go">Découvrir →</span>
+      </a>
+
+      <!-- ▼▼ SÉRIE 2 ▼▼ -->
+      <a class="card" href="https://hervepezzini1.wixsite.com/safeminite" target="_blank" rel="noopener">
+        <div class="num">02</div>
+        <h3>Sa féminité</h3>
+        <p>Une déclaration photographique : des fragments de féminité saisis sur le vif, sans mise en scène, pour célébrer les petits riens de l'être aimé.</p>
+        <span class="go">Découvrir →</span>
+      </a>
+
+      <!-- ▼▼ SÉRIE 3 ▼▼ -->
+      <a class="card" href="https://hervepezzini1.wixsite.com/pavillonn" target="_blank" rel="noopener">
+        <div class="num">03</div>
+        <h3>Dix jours au Pavillon N</h3>
+        <p>Des nuits sans sommeil, des mots qui se dérobent, dix jours à l'écart du monde. Puis la lente remontée à la surface, et ceux qui ont attendu au bord.</p>
+        <span class="go">Découvrir →</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section id="portraits">
+  <div class="wrap">
+    <h2>Portraits</h2>
+    <div class="grid single">
+      <a class="card" href="https://hervepezzini1.wixsite.com/portraits" target="_blank" rel="noopener">
+        <h3>Portraits</h3>
+        <p>Portraits, photos de famille, de grossesse et de naissance, réalisés dans l'Ain, l'Isère et le Rhône.</p>
+        <span class="go">Découvrir →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="musiciens">
+  <div class="wrap">
+    <h2>Musiciens</h2>
+    <div class="grid single">
+      <a class="card" href="https://hervepezzini1.wixsite.com/musiciens" target="_blank" rel="noopener">
+        <h3>Musiciens</h3>
+        <p>Des musiciens saisis sur scène, dans la lumière et l'énergie du moment.</p>
+        <span class="go">Découvrir →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="apropos">
+  <div class="wrap">
+    <h2>À propos</h2>
+    <div class="about">
+      <p>Je photographie depuis l'âge de 15 ans, en même temps que je découvre la musique : deux passions que je mène de front depuis. L'argentique étant alors la seule voie, je me suis vite tourné vers le laboratoire pour développer et tirer mes images en noir et blanc.</p>
+      <p>Depuis trois décennies, je cueille mes images dans la rue et photographie ceux qui l'empruntent, sous l'influence des photographes humanistes du siècle dernier : des instants à la fois banals et uniques. Mon livre « Inconnus Familiers / Familiar Unknowns » (Snap Collective Publishing, Londres) en est le point d'orgue. Dans le cercle familial, je saisis aussi sur le vif le quotidien de mes enfants.</p>
+      <p>Depuis 2019, je réalise des portraits, persuadé qu'ils peuvent renforcer l'estime de soi des modèles. Aujourd'hui, je développe ma démarche d'auteur en composant des séries à caractère social, documentaire ou purement artistique, avec un engagement qui répond moins à une volonté qu'à un besoin.</p>
+      <p>Je réalise vos portraits et reportages dans l'Ain, l'Isère et le Rhône (01, 38, 69), et peux me déplacer ailleurs sur demande.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <a class="mail" href="mailto:contact@hervepezzini-photo.fr">contact@hervepezzini-photo.fr</a>
+    <p>Pour un projet, une commande ou une demande d'information, écrivez-moi.</p>
+  </div>
+</section>
+
+<section id="mentions">
+  <div class="wrap">
+    <h2>Mentions légales</h2>
+    <div class="txt">
+      <p><strong>Éditeur du site :</strong> Hervé Pezzini, photographe, entrepreneur individuel (micro-entreprise). SIREN : 879 924 835. Adresse : 69780 Saint-Pierre-de-Chandieu, France. Email : contact@hervepezzini-photo.fr.</p>
+      <p><strong>Directeur de la publication :</strong> Hervé Pezzini.</p>
+      <p><strong>Hébergement :</strong> GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Nom de domaine enregistré auprès d'OVH SAS, 2 rue Kellermann, 59100 Roubaix, France.</p>
+      <p><strong>Propriété intellectuelle :</strong> toutes les photographies et tous les textes présentés sur ce site et sur les sites liés sont la propriété de Hervé Pezzini. Toute reproduction, représentation ou utilisation sans autorisation écrite préalable est interdite.</p>
+      <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée via formulaire ni cookie de suivi. Les messages envoyés par email ne sont utilisés que pour répondre à votre demande.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <span>© <span id="y">2026</span> Hervé Pezzini — Tous droits réservés</span>
+    <span><a href="#apropos">À propos</a> &nbsp;·&nbsp; <a href="#contact">Contact</a> &nbsp;·&nbsp; <a href="#mentions">Mentions légales</a></span>
+  </footer>
+</div>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
